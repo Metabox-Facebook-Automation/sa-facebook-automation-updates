@@ -1,10 +1,19 @@
 {
  "changes": [
-  "Create/Edit Profile form ka naya design — approved preview jaisa: platform chips par har platform ke brand icons (Facebook, YouTube, Google, Instagram, TikTok, X, WhatsApp, Telegram), selected chip solid blue bhari hui",
-  "Profile Name wala naya khana placeholder ke saath shamil, bara Create Profile title aur upar dayein X band button, edit par Save Profile button",
-  "Form ke neeche naya footer — fingerprint note ke saath Cancel aur Create Profile buttons aik row me; dropdown labels ab mukhtasar: Chrome, Windows 11 · Desktop, No Proxy, Asia/Karachi"
+  "Naya Outlook AC tab shamil — account list ke saath browsers kholne wala helper: browser select karo (Chrome, Firefox, Edge, Brave — asal installed browsers apne engine ke saath), aik saath 3-6 browsers Outlook signup page par khul jate hain, har account ka apna alag browser profile",
+  "Account list me manual add, bulk paste (har line aik account) aur auto-generate shamil — tool khud usernames bana kar list me daal deta hai (base naam + number, password shared ya har account ka alag, date of birth fixed ya random 18+); signup aur CAPTCHA user khud karta hai, tool sirf browser kholta hai aur details copy-ready samne rakhta hai",
+  "Khule hue accounts ke cards shamil — har field ke saath copy button, Done/Failed status save ho jata hai; account data sirf local PC par rehta hai"
  ],
  "history": [
+  {
+   "version": "1.7.56-test",
+   "kind": "feature",
+   "changes": [
+    "Naya Outlook AC tab shamil — account list ke saath browsers kholne wala helper: browser select karo (Chrome, Firefox, Edge, Brave — asal installed browsers apne engine ke saath), aik saath 3-6 browsers Outlook signup page par khul jate hain, har account ka apna alag browser profile",
+    "Account list me manual add, bulk paste (har line aik account) aur auto-generate shamil — tool khud usernames bana kar list me daal deta hai (base naam + number, password shared ya har account ka alag, date of birth fixed ya random 18+); signup aur CAPTCHA user khud karta hai, tool sirf browser kholta hai aur details copy-ready samne rakhta hai",
+    "Khule hue accounts ke cards shamil — har field ke saath copy button, Done/Failed status save ho jata hai; account data sirf local PC par rehta hai"
+   ]
+  },
   {
    "version": "1.7.55-test",
    "kind": "feature",
@@ -496,9 +505,9 @@
    "version": "1.7.0-test.1"
   }
  ],
- "notes": "Naya version v1.7.54-test tayyar hai. Usage duration tracking (main 1.7.36 jaisa) — app har 5 minute par apna chala hua waqt license server ko bhejti hai (sirf install-id + license status + minutes), dashboard Analytics me har device ka Kul Waqt dikhega; baqi sab 1.7.53-test jaisa (heartbeat har boot par, Create Profile redesign + platform chips, Settings Google Apps card, disconnect FK fix, upload pacing, Schedule filter, license gate, YouTube per-channel Open button, Analytics aik tab, minimal profiles list, Electron 45.2.3, DB v27).",
- "size": 172546648,
+ "notes": "Naya version v1.7.56-test tayyar hai. Outlook AC helper tab shamil hai — browser select karke (Chrome/Firefox/Edge/Brave) aik saath 3-6 browsers Outlook signup page par kholo, account list manual/bulk paste/auto-generate se banao, copy buttons se details paste karo, Done/Failed mark karo (signup aur CAPTCHA khud karna hai — tool sirf browser kholta hai); baqi sab 1.7.55-test jaisa (Create Profile mockup-match form, usage duration, heartbeat har boot par, Google Apps card, disconnect FK fix, upload pacing, Schedule filter, license gate, Analytics aik tab, Electron 45.2.3, DB v28).",
+ "size": 172559426,
  "url": "https://drive.google.com/uc?export=download&id=1Rdg6hlRulrYnKi78Jg5FzGGDgdRetuv8",
- "version": "1.7.55-test",
+ "version": "1.7.56-test",
  "kind": "feature"
 }
