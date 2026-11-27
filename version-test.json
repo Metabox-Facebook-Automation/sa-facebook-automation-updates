@@ -1,9 +1,17 @@
 {
  "changes": [
-  "Outlook AC ke browsers ab screen par barabar tile hote hain — pehle windows full-screen khulte thay aur aik doosre ke upar aa jate thay; ab count ke hisaab se chhoti mini windows barabar me khulti hain: 1 ho to 1, 2 hon to 2 barabar me, 3 hon to teenon aik line me, 4 hon to 2 upar 2 neeche, 5 hon to 3 upar 2 neeche, 6 hon to 3 upar 3 neeche",
-  "Window ka size screen ke asal size se khud hisaab hota hai — chhoti screen par bhi windows overlap nahi hote; count me ab 1 aur 2 bhi shamil hain"
+  "Outlook AC wala hissa app se hata diya gaya hai — sidebar saaf kar diya gaya hai aur app halki ho gayi hai",
+  "Outlook accounts ka purana data mehfooz hai — koi data delete nahi hua, sirf screen se hissa gaya hai"
  ],
  "history": [
+  {
+   "version": "1.7.58-test",
+   "kind": "fix",
+   "changes": [
+    "Outlook AC wala hissa app se hata diya gaya hai — sidebar saaf kar diya gaya hai aur app halki ho gayi hai",
+    "Outlook accounts ka purana data mehfooz hai — koi data delete nahi hua, sirf screen se hissa gaya hai"
+   ]
+  },
   {
    "version": "1.7.57-test",
    "kind": "feature",
@@ -513,8 +521,8 @@
   }
  ],
  "notes": "Naya version v1.7.56-test tayyar hai. Outlook AC helper tab shamil hai — browser select karke (Chrome/Firefox/Edge/Brave) aik saath 3-6 browsers Outlook signup page par kholo, account list manual/bulk paste/auto-generate se banao, copy buttons se details paste karo, Done/Failed mark karo (signup aur CAPTCHA khud karna hai — tool sirf browser kholta hai); baqi sab 1.7.55-test jaisa (Create Profile mockup-match form, usage duration, heartbeat har boot par, Google Apps card, disconnect FK fix, upload pacing, Schedule filter, license gate, Analytics aik tab, Electron 45.2.3, DB v28).",
- "size": 172561164,
+ "size": 172547013,
  "url": "https://drive.google.com/uc?export=download&id=1Rdg6hlRulrYnKi78Jg5FzGGDgdRetuv8",
- "version": "1.7.57-test",
- "kind": "feature"
+ "version": "1.7.58-test",
+ "kind": "fix"
 }
